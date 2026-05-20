@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>ShopSmart | Carrinho de Compras Inteligente</title>
+
+  <meta
+    name="description"
+    content="Sistema moderno de carrinho de compras com histórico, sugestões de produtos e cálculo total."
+  />
+
+  <meta property="og:title" content="ShopSmart" />
+  <meta
+    property="og:description"
+    content="Carrinho de compras profissional e moderno."
+  />
+
+  <meta property="og:type" content="website" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <header class="header">
+    <div class="header__container">
+      <h1 class="header__title">ShopSmart</h1>
+
+      <nav class="nav" aria-label="Menu principal">
+        <button class="nav__button nav__button--active" data-tab="products">
+          Produtos
+        </button>
+
+        <button class="nav__button" data-tab="history">
+          Histórico
+        </button>
+
+        <button class="nav__button" data-tab="suggestions">
+          Sugestões
+        </button>
+
+        <button class="nav__button" data-tab="cart">
+          Carrinho
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main">
+
+    <!-- PRODUTOS -->
+    <section class="tab tab--active" id="products">
+
+      <h2 class="section-title">Produtos Disponíveis</h2>
+
+      <div class="products" id="productList"></div>
+
+    </section>
+
+    <!-- HISTÓRICO -->
+    <section class="tab" id="history">
+
+      <h2 class="section-title">Histórico de Compras</h2>
+
+      <div class="history">
+
+        <article class="history__card">
+          <h3>Compra #001</h3>
+          <p>2x Notebook Gamer</p>
+          <span>R$ 9.000</span>
+        </article>
+
+        <article class="history__card">
+          <h3>Compra #002</h3>
+          <p>1x Headset + 1x Mouse</p>
+          <span>R$ 700</span>
+        </article>
+
+        <article class="history__card">
+          <h3>Compra #003</h3>
+          <p>3x Teclado Mecânico</p>
+          <span>R$ 1.200</span>
+        </article>
+
+      </div>
+
+    </section>
+
+    <!-- SUGESTÕES -->
+    <section class="tab" id="suggestions">
+
+      <h2 class="section-title">Sugestões para Você</h2>
+
+      <div class="suggestions">
+
+        <article class="suggestion-card">
+          <h3>Combo Gamer</h3>
+          <p>Mouse + Headset + Mousepad</p>
+        </article>
+
+        <article class="suggestion-card">
+          <h3>Kit Escritório</h3>
+          <p>Monitor + Teclado + Webcam</p>
+        </article>
+
+        <article class="suggestion-card">
+          <h3>Setup Premium</h3>
+          <p>Notebook + SSD + Dock Station</p>
+        </article>
+
+      </div>
+
+    </section>
+
+    <!-- CARRINHO -->
+    <section class="tab" id="cart">
+
+      <h2 class="section-title">Seu Carrinho</h2>
+
+      <div id="cartItems" class="cart-items"></div>
+
+      <div class="cart-total">
+        <h3>Total:</h3>
+        <span id="cartTotal">R$ 0</span>
+      </div>
+
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
